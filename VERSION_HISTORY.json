@@ -1,0 +1,34 @@
+[
+  {
+    "version": "1.1.0-2025-09-14T13:15:20.087583Z",
+    "timestamp": "2025-09-14T13:15:20.087645Z",
+    "status": "active",
+    "author": "System",
+    "approved_by": "Developer",
+    "changes": [
+      "Initial system initialization"
+    ],
+    "files_affected": [
+      "all"
+    ],
+    "compatibility_check": "passed",
+    "rollback_available": false
+  },
+  {
+    "version": "1.1.1-2025-09-14T13:15:20.255741Z",
+    "timestamp": "2025-09-14T13:15:20.255753Z",
+    "status": "active",
+    "author": "DemoSystem",
+    "approved_by": "Developer",
+    "changes": [
+      "Add comprehensive testing framework documentation"
+    ],
+    "files_affected": [
+      "Build_Aipha_1.1.md",
+      "project_structure.md"
+    ],
+    "compatibility_check": "passed",
+    "rollback_available": true,
+    "change_id": "0b8f9234"
+  }
+]
